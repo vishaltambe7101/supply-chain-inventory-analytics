@@ -1,0 +1,61 @@
+SKU_ID,Product_Name,Category,Warehouse_Location,Current_Stock,Reorder_Point,Safety_Stock,Unit_Cost_USD,Inventory_Value_USD,Monthly_Demand_Units,Stock_Status
+SKU-5001,Packaging Item 01,Packaging,Mumbai Hub,79,64,26,181.67,14351.93,107,Healthy
+SKU-5002,Packaging Item 02,Packaging,Mumbai Hub,803,151,63,149.31,119895.93,253,Overstock
+SKU-5003,Apparel Item 03,Apparel,Delhi NCR,394,211,88,114.85,45250.9,352,Healthy
+SKU-5004,Packaging Item 04,Packaging,Chennai Port,106,173,72,84.04,8908.24,289,Low Stock
+SKU-5005,Electronics Item 05,Electronics,Bengaluru DC,181,225,93,161.23,29182.63,375,Low Stock
+SKU-5006,Home Goods Item 06,Home Goods,Delhi NCR,1105,229,95,98.92,109306.6,382,Overstock
+SKU-5007,Home Goods Item 07,Home Goods,Mumbai Hub,283,156,65,91.49,25891.67,261,Healthy
+SKU-5008,Apparel Item 08,Apparel,Delhi NCR,1028,195,81,14.35,14751.8,325,Overstock
+SKU-5009,Packaging Item 09,Packaging,Chennai Port,682,175,73,140.13,95568.66,293,Overstock
+SKU-5010,Raw Materials Item 10,Raw Materials,Delhi NCR,484,125,52,96.0,46464.0,209,Overstock
+SKU-5011,Home Goods Item 11,Home Goods,Chennai Port,187,147,61,87.37,16338.19,246,Healthy
+SKU-5012,Home Goods Item 12,Home Goods,Chennai Port,244,51,21,61.55,15018.2,85,Overstock
+SKU-5013,Apparel Item 13,Apparel,Mumbai Hub,59,55,23,105.06,6198.54,92,Healthy
+SKU-5014,Electronics Item 14,Electronics,Mumbai Hub,1093,209,87,59.48,65011.64,349,Overstock
+SKU-5015,Home Goods Item 15,Home Goods,Delhi NCR,399,225,93,70.08,27961.92,375,Healthy
+SKU-5016,Electronics Item 16,Electronics,Delhi NCR,480,163,68,112.79,54139.2,272,Healthy
+SKU-5017,Raw Materials Item 17,Raw Materials,Chennai Port,0,58,24,123.43,0.0,98,Out of Stock
+SKU-5018,Electronics Item 18,Electronics,Bengaluru DC,281,132,55,103.36,29044.16,221,Healthy
+SKU-5019,Raw Materials Item 19,Raw Materials,Mumbai Hub,201,37,15,29.85,5999.85,63,Overstock
+SKU-5020,Apparel Item 20,Apparel,Mumbai Hub,150,102,42,26.29,3943.5,170,Healthy
+SKU-5021,Apparel Item 21,Apparel,Delhi NCR,261,164,68,133.88,34942.68,274,Healthy
+SKU-5022,Electronics Item 22,Electronics,Chennai Port,213,37,15,26.74,5695.62,63,Overstock
+SKU-5023,Apparel Item 23,Apparel,Chennai Port,484,226,94,28.8,13939.2,377,Healthy
+SKU-5024,Apparel Item 24,Apparel,Mumbai Hub,469,186,77,173.32,81287.08,311,Healthy
+SKU-5025,Home Goods Item 25,Home Goods,Chennai Port,270,180,75,129.37,34929.9,300,Healthy
+SKU-5026,Packaging Item 26,Packaging,Delhi NCR,131,55,23,113.91,14922.21,93,Healthy
+SKU-5027,Raw Materials Item 27,Raw Materials,Chennai Port,685,152,63,53.88,36907.8,254,Overstock
+SKU-5028,Raw Materials Item 28,Raw Materials,Bengaluru DC,232,162,67,79.0,18328.0,271,Healthy
+SKU-5029,Home Goods Item 29,Home Goods,Bengaluru DC,399,239,99,132.99,53063.01,399,Healthy
+SKU-5030,Home Goods Item 30,Home Goods,Delhi NCR,38,85,35,128.43,4880.34,142,Low Stock
+SKU-5031,Packaging Item 31,Packaging,Delhi NCR,504,178,74,62.69,31595.76,297,Healthy
+SKU-5032,Electronics Item 32,Electronics,Bengaluru DC,488,196,81,174.65,85229.2,327,Healthy
+SKU-5033,Apparel Item 33,Apparel,Bengaluru DC,420,153,64,23.72,9962.4,256,Healthy
+SKU-5034,Apparel Item 34,Apparel,Delhi NCR,65,40,16,52.69,3424.85,67,Healthy
+SKU-5035,Packaging Item 35,Packaging,Bengaluru DC,215,233,97,15.7,3375.5,389,Low Stock
+SKU-5036,Raw Materials Item 36,Raw Materials,Delhi NCR,0,190,79,151.43,0.0,317,Out of Stock
+SKU-5037,Electronics Item 37,Electronics,Delhi NCR,343,222,92,96.72,33174.96,371,Healthy
+SKU-5038,Raw Materials Item 38,Raw Materials,Mumbai Hub,301,141,58,178.83,53827.83,235,Healthy
+SKU-5039,Electronics Item 39,Electronics,Mumbai Hub,57,100,42,154.31,8795.67,168,Low Stock
+SKU-5040,Raw Materials Item 40,Raw Materials,Delhi NCR,23,83,34,182.01,4186.23,139,Low Stock
+SKU-5041,Electronics Item 41,Electronics,Delhi NCR,106,76,32,72.58,7693.48,128,Healthy
+SKU-5042,Apparel Item 42,Apparel,Bengaluru DC,42,194,81,109.91,4616.22,324,Low Stock
+SKU-5043,Raw Materials Item 43,Raw Materials,Mumbai Hub,364,125,52,32.44,11808.16,209,Healthy
+SKU-5044,Packaging Item 44,Packaging,Bengaluru DC,0,207,86,172.79,0.0,345,Out of Stock
+SKU-5045,Home Goods Item 45,Home Goods,Bengaluru DC,455,174,72,69.13,31454.15,291,Healthy
+SKU-5046,Raw Materials Item 46,Raw Materials,Delhi NCR,209,80,33,33.27,6953.43,134,Healthy
+SKU-5047,Home Goods Item 47,Home Goods,Chennai Port,79,52,21,124.23,9814.17,87,Healthy
+SKU-5048,Raw Materials Item 48,Raw Materials,Bengaluru DC,97,114,47,116.1,11261.7,190,Low Stock
+SKU-5049,Apparel Item 49,Apparel,Mumbai Hub,115,58,24,47.88,5506.2,98,Healthy
+SKU-5050,Home Goods Item 50,Home Goods,Delhi NCR,77,36,15,73.34,5647.18,60,Healthy
+SKU-5051,Electronics Item 51,Electronics,Chennai Port,174,102,42,8.96,1559.04,171,Healthy
+SKU-5052,Home Goods Item 52,Home Goods,Bengaluru DC,409,181,75,92.37,37779.33,303,Healthy
+SKU-5053,Raw Materials Item 53,Raw Materials,Delhi NCR,364,122,51,21.82,7942.48,204,Healthy
+SKU-5054,Home Goods Item 54,Home Goods,Mumbai Hub,0,216,90,125.5,0.0,360,Out of Stock
+SKU-5055,Packaging Item 55,Packaging,Chennai Port,54,55,23,131.35,7092.9,93,Low Stock
+SKU-5056,Apparel Item 56,Apparel,Mumbai Hub,118,234,97,133.89,15799.02,391,Low Stock
+SKU-5057,Electronics Item 57,Electronics,Mumbai Hub,0,46,19,147.86,0.0,77,Out of Stock
+SKU-5058,Home Goods Item 58,Home Goods,Mumbai Hub,332,200,83,78.08,25922.56,334,Healthy
+SKU-5059,Apparel Item 59,Apparel,Chennai Port,100,156,65,126.03,12603.0,261,Low Stock
+SKU-5060,Home Goods Item 60,Home Goods,Mumbai Hub,252,220,92,140.95,35519.4,368,Healthy

@@ -1,0 +1,16 @@
+Supplier_ID,Supplier_Name,Country,Category,Contract_Lead_Time_Days,Rating_Out_Of_5,Payment_Terms
+SUP-201,Global Electronics Supply Co. 1,Germany,Electronics,10,3.3,Net 45
+SUP-202,Global Packaging Supply Co. 2,China,Packaging,20,3.8,Net 30
+SUP-203,Global Raw Supply Co. 3,India,Raw Materials,7,4.7,Net 60
+SUP-204,Global Apparel Supply Co. 4,Mexico,Apparel,20,3.5,Net 30
+SUP-205,Global Home Supply Co. 5,Vietnam,Home Goods,7,4.4,Net 30
+SUP-206,Global Electronics Supply Co. 6,Germany,Electronics,25,3.6,Net 45
+SUP-207,Global Packaging Supply Co. 7,Germany,Packaging,19,3.3,Net 30
+SUP-208,Global Raw Supply Co. 8,India,Raw Materials,14,3.8,Net 60
+SUP-209,Global Apparel Supply Co. 9,Germany,Apparel,18,4.5,Net 30
+SUP-210,Global Home Supply Co. 10,India,Home Goods,5,4.6,Net 60
+SUP-211,Global Electronics Supply Co. 11,Mexico,Electronics,10,3.8,Net 45
+SUP-212,Global Packaging Supply Co. 12,Vietnam,Packaging,13,4.7,Net 30
+SUP-213,Global Raw Supply Co. 13,Germany,Raw Materials,15,3.5,Net 45
+SUP-214,Global Apparel Supply Co. 14,USA,Apparel,19,3.7,Net 45
+SUP-215,Global Home Supply Co. 15,Mexico,Home Goods,20,4.6,Net 60
